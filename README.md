@@ -1,312 +1,316 @@
-<!-- ================================================== -->
-<!-- BANNIÈRE -->
-<!-- ================================================== -->
+# MANAL BELKHDIM
+### Finance de Marché · Analyse Financière · Investissement
 
-<div align="center">
+Étudiante en deuxième année de Master Finance de Marché et d'Entreprise  
+FSJES Souissi – Université Mohammed V de Rabat  
+📍 Rabat, Maroc
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D35,50:173B62,100:0D9488&height=190&section=header&text=MANAL%20BELKHDIM&fontSize=43&fontColor=FFFFFF&fontAlignY=42&desc=FINANCE%20%7C%20MARCHÉS%20FINANCIERS%20%7C%20INVESTISSEMENT&descSize=13&descAlignY=65&animation=fadeIn" width="100%"/>
-
-### Étudiante en Master Finance de Marché et d'Entreprise
-
-📍 Rabat, Maroc &nbsp; | &nbsp; 🎓 Université Mohammed V
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mon%20profil-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/manal-belkhdim-2676352b5/)
-[![GitHub](https://img.shields.io/badge/GitHub-Mon%20portfolio-181717?style=flat-square&logo=github)](https://github.com/)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/manal-belkhdim-2676352b5/) · [GitHub](https://github.com/manal-belkhdim)
 
 ---
 
-## 01 — PROFIL
+## 01. PROFIL
 
 ### Comprendre les marchés. Analyser les données. Éclairer les décisions.
 
 Bienvenue dans mon espace professionnel !
 
-Je suis étudiante en deuxième année du Master Finance de Marché et d'Entreprise à la FSJES Souissi – Université Mohammed V de Rabat.
+Actuellement en deuxième année du Master Finance de Marché et d'Entreprise à l'Université Mohammed V de Rabat, je m'intéresse particulièrement aux marchés financiers, aux stratégies d'investissement, à la gestion de portefeuille et à l'analyse financière.
 
-Passionnée par la finance, je m'intéresse particulièrement aux marchés financiers, aux stratégies d'investissement, à la gestion de portefeuille et à l'analyse financière.
+Mon parcours académique et mes expériences professionnelles m'ont permis de développer une vision transversale de la finance, associant analyse des états financiers, compréhension des marchés de capitaux, gestion des risques et pilotage de la performance.
 
-Mon parcours universitaire et mes expériences professionnelles m'ont permis de développer une vision transversale de la finance, allant de l'analyse des états financiers à la compréhension des mécanismes des marchés de capitaux, en passant par la gestion des risques et le pilotage de la performance.
+À travers ce portfolio, je partage mes travaux universitaires, mes recherches, mes projets d'analyse et les compétences développées tout au long de mon parcours.
 
-Ce portfolio rassemble mes travaux académiques, mes recherches et mes projets pratiques. Il représente également mon évolution, ma curiosité et ma volonté de transformer les connaissances théoriques en compétences opérationnelles.
+**Mon objectif professionnel**
 
-<details>
-<summary><b>🎯 Mon objectif professionnel</b></summary>
-
-Intégrer un stage de fin d'études de quatre mois à partir de janvier 2027, idéalement dans les domaines suivants :
+Je recherche un stage de fin d'études à partir de janvier 2027, principalement dans les domaines suivants :
 
 - Finance de marché et activités d'investissement.
 - Gestion de portefeuille et analyse des marchés.
 - Analyse financière et évaluation d'entreprise.
 - Gestion des risques financiers.
 
-Je suis particulièrement motivée par les environnements qui me permettront d'apprendre, de contribuer à des missions concrètes et de développer mon expertise financière.
-
-</details>
+Je suis particulièrement motivée par les environnements qui favorisent l'apprentissage, l'analyse et la participation à des missions concrètes.
 
 ---
 
-## 02 — DOMAINES D'INTÉRÊT
-
-<div align="center">
+## 02. DOMAINES D'INTÉRÊT
 
 | 📈 Finance de marché | 📊 Analyse financière |
-|:---:|:---:|
+|:---|:---|
 | Marchés de capitaux | Analyse des états financiers |
-| IPO et instruments financiers | Ratios et rentabilité |
+| Introductions en bourse (IPO) | Analyse des ratios |
 | Gestion de portefeuille | Évaluation d'entreprise |
 | Investissement | Consolidation IFRS |
 
 | 🛡️ Gestion des risques | ⚙️ Pilotage de la performance |
-|:---:|:---:|
+|:---|:---|
 | COSO et ISO 31000 | Méthode ABC |
 | Contrôle interne | Balanced Scorecard |
-| Risques opérationnels | OVAR |
+| Risques opérationnels | Méthode OVAR |
 | Référentiels bancaires | Contrôle de gestion |
 
-</div>
-
 ---
 
-## 03 — MES PROJETS
+## 03. PROJETS ACADÉMIQUES ET RECHERCHES
 
-*De la recherche académique à l'analyse financière appliquée.*
+*Des travaux qui illustrent mon intérêt pour la finance, les marchés et l'analyse économique.*
 
-### 📈 01. Les introductions en bourse à la Bourse de Casablanca (2015–2024)
+### 01 — Dynamique des introductions en bourse à la Bourse de Casablanca (2015–2024)
 
-<kbd>Recherche académique</kbd> <kbd>Marché financier marocain</kbd>
+`PFE de Licence` `Marché financier marocain` `Recherche académique`
 
-**Problématique :** Comment a évolué la dynamique des introductions en bourse au Maroc entre 2015 et 2024 ?
+Étude de l'évolution des introductions en bourse au Maroc sur la période 2015–2024, visant à comprendre la dynamique du marché des capitaux et son rôle dans le financement des entreprises.
 
-Une étude consacrée aux IPO au Maroc, combinant une approche conceptuelle et une analyse empirique des entreprises introduites en bourse.
-
-**Travaux réalisés :**
-- Étude des mécanismes et des enjeux des IPO.
-- Analyse des entreprises introduites entre 2015 et 2024.
+**Principaux axes :**
+- Présentation du marché boursier marocain et du mécanisme des IPO.
+- Analyse des entreprises introduites en bourse.
 - Étude de la répartition sectorielle.
 - Analyse des caractéristiques des entreprises cotées.
-- Exploration du rôle de la Bourse de Casablanca dans le financement des entreprises.
+- Identification des tendances et des limites du marché marocain.
 
-**Distinction :** Mention Bien.
+📄 **[Consulter le mémoire PDF](docs/PFE-Licence-IPO-Casablanca.pdf)**
 
-🔗 [Consulter le projet sur GitHub](https://github.com/YOUR-USERNAME/ipo-casablanca-2015-2024)
+### 02 — Analyse financière du Groupe Maroc Telecom
 
----
+`Analyse financière` `IFRS` `Consolidation`
 
-### 📊 02. Analyse financière du Groupe Maroc Telecom (2023–2025)
+Projet universitaire consacré à l'analyse des comptes consolidés du Groupe Maroc Telecom.
 
-<kbd>Analyse financière</kbd> <kbd>Normes IFRS</kbd> <kbd>Consolidation</kbd>
+**Principaux axes :**
+- Analyse du bilan consolidé.
+- Étude de la qualité des actifs et du goodwill.
+- Analyse de la rentabilité et des indicateurs financiers.
+- Étude du Free Cash Flow et de l'endettement.
+- Analyse des ratios ROE et ROA.
 
-Analyse des états financiers consolidés du Groupe Maroc Telecom sur trois exercices, dans le cadre d'un projet universitaire réalisé en équipe.
+**Ma contribution :** présentation du groupe, analyse de l'actif du bilan et étude du goodwill.
 
-**Travaux réalisés :**
-- Lecture et analyse du bilan consolidé.
-- Analyse des indicateurs publiés et ajustés.
-- Étude de la dépréciation du goodwill.
-- Analyse du Free Cash Flow et de l'endettement.
-- Évaluation de la rentabilité à travers les ratios ROE et ROA.
-- Comparaison sectorielle avec Orange Groupe.
+### 03 — Article scientifique : Le rôle de l'université dans la dynamique d'innovation du secteur automobile
 
-**Ma contribution :** Présentation du Groupe, analyse de l'actif du bilan et étude de la qualité du goodwill.
+`Recherche scientifique` `Innovation` `Économie du savoir`
 
-🔗 [Consulter le projet sur LinkedIn](https://www.linkedin.com/in/manal-belkhdim-2676352b5/overlay/Project/676274117/treasury/?profileId=ACoAAEu77i8BgNJllhjUORMV7OYBClRnm7uFMqQ)
+Participation à la réalisation d'un travail de recherche collectif consacré à la contribution de l'université à la dynamique d'innovation dans le secteur automobile.
 
-🔗 [Consulter le dépôt GitHub](https://github.com/YOUR-USERNAME/maroc-telecom-ifrs-analysis)
+Ce travail a été réalisé en équipe de quatre étudiants de Master, avec un accompagnement académique et une démarche de recherche structurée. L'article a été soumis à une revue scientifique et n'est pas encore publié.
 
----
+📄 **[Consulter l'article PDF](docs/Article-Innovation-Secteur-Automobile.pdf)**
 
-### 🛡️ 03. Contrôle interne des salles des marchés
+### 04 — Contrôle interne des salles des marchés
 
-<kbd>Risk Management</kbd> <kbd>Contrôle interne</kbd> <kbd>Institutions financières</kbd>
+`Risk Management` `Contrôle interne` `Institutions financières`
 
 Étude des mécanismes de contrôle interne et de maîtrise des risques dans les salles des marchés.
 
-**Axes étudiés :**
-- COSO : composantes et principes du contrôle interne.
+**Principaux axes :**
+- Référentiel COSO et composantes du contrôle interne.
+- Référentiels COCO et ISO 31000.
 - Comité de Bâle et réglementation bancaire.
-- COCO et ISO 31000.
 - Modèle des trois lignes de l'IIA.
 - Risques opérationnels, de marché et de fraude.
-- Réglementation : Bâle, MiFID II et Sarbanes-Oxley.
 
-**Objectif :** Comprendre comment les établissements financiers organisent leurs dispositifs de contrôle et assurent la maîtrise de leurs risques.
+### 05 — Méthode ABC : calcul des coûts et pilotage de la performance
 
-🔗 [Consulter le dépôt GitHub](https://github.com/YOUR-USERNAME/internal-control-trading-rooms)
+`Contrôle de gestion` `Activity-Based Costing` `Performance`
 
----
+Étude de la méthode ABC et de sa contribution à une meilleure allocation des charges indirectes.
 
-### ⚙️ 04. Méthode ABC : calcul des coûts et pilotage de la performance
-
-<kbd>Contrôle de gestion</kbd> <kbd>ABC</kbd> <kbd>Performance</kbd>
-
-Étude de la méthode Activity-Based Costing et de sa contribution à une meilleure allocation des charges indirectes.
-
-**Axes étudiés :**
-- Comparaison entre les méthodes traditionnelles et ABC.
+**Principaux axes :**
 - Identification des activités et des inducteurs de coûts.
+- Comparaison entre méthodes traditionnelles et méthode ABC.
 - Analyse de la rentabilité des produits et des clients.
-- Comparaison ABC et TDABC.
+- Comparaison entre ABC et TDABC.
 - Articulation avec le Balanced Scorecard et la méthode OVAR.
 
-**Objectif :** Montrer comment une meilleure compréhension des coûts contribue à améliorer les décisions managériales.
+### 06 — Finances publiques : analyse budgétaire du Maroc
 
-🔗 [Consulter le dépôt GitHub](https://github.com/YOUR-USERNAME/activity-based-costing)
+`Finances publiques` `Analyse budgétaire`
 
----
+Travail universitaire consacré à l'analyse des finances publiques marocaines.
 
-### 💹 05. Championnat de l'École de la Bourse de Casablanca – 2026
+**Principaux axes :**
+- Recettes et dépenses publiques.
+- Déficit budgétaire et dette publique.
+- Investissement public.
+- Priorités budgétaires et politiques publiques.
 
-<kbd>Investissement</kbd> <kbd>Simulation boursière</kbd> <kbd>Portefeuille</kbd>
+### 07 — Championnat de l'École de la Bourse de Casablanca – 2026
 
-Participation à une simulation d'investissement sur le marché boursier marocain, avec un capital virtuel initial de 1 000 000 MAD.
+`Simulation boursière` `Investissement` `Gestion de portefeuille`
+
+Participation à une simulation d'investissement sur le marché boursier marocain avec un capital virtuel initial de 1 000 000 MAD.
 
 **Activités :**
-- Suivi des sociétés cotées à la Bourse de Casablanca.
+- Suivi des sociétés cotées.
 - Observation des cours et des mouvements du marché.
 - Prise de décisions d'investissement.
 - Réflexion sur la diversification du portefeuille.
 - Suivi de la performance et des risques.
 
-**Objectif :** Confronter les connaissances théoriques à un environnement de simulation boursière.
+---
 
-🔗 [Consulter le dépôt GitHub](https://github.com/YOUR-USERNAME/casablanca-stock-market)
+## 04. PARCOURS ACADÉMIQUE
+
+🎓 **Master Finance de Marché et d'Entreprise**  
+2025 – 2027  
+FSJES Souissi – Université Mohammed V de Rabat  
+Deuxième année de Master.
+
+🎓 **Licence fondamentale en Gestion**  
+2022 – 2025  
+FSJES Souissi – Université Mohammed V de Rabat  
+Mention : Assez bien.
+
+🎓 **Baccalauréat en Sciences économiques**  
+2022  
+Maroc.
 
 ---
 
-### 🏛️ 06. Finances publiques : analyse du budget de l'État marocain
+## 05. EXPÉRIENCES PROFESSIONNELLES
 
-<kbd>Finances publiques</kbd> <kbd>Analyse budgétaire</kbd>
+*Des expériences complémentaires dans les domaines de la comptabilité, de la fiscalité, des opérations bancaires et des services commerciaux.*
 
-Étude de l'évolution du budget de l'État marocain à travers la Loi de finances 2025 et le Projet de loi de finances 2026.
+### Cypher Conseil et Gestion
+**Expérience en comptabilité et gestion de la paie** · 2023
 
-**Axes étudiés :**
-- Recettes et dépenses publiques.
-- Déficit budgétaire et dette publique.
-- Investissement public.
-- Priorités budgétaires.
-- Éducation, santé et protection sociale.
+- Suivi des opérations bancaires et de trésorerie.
+- Enregistrement des opérations d'achat et de vente.
+- Participation aux travaux de préparation de la paie.
+- Suivi des déclarations sociales auprès de la CNSS.
 
-🔗 [Consulter le dépôt GitHub](https://github.com/YOUR-USERNAME/morocco-public-finance)
+### Trésorerie Générale du Royaume – TGR
+**Perception Al Massira, Témara** · Avril – Mai 2024
+
+- Participation aux opérations de recouvrement des créances.
+- Suivi et traitement des dossiers de recouvrement.
+- Appui aux activités administratives et financières du service.
+
+### Al Barid Bank
+**Agence de Skhirat** · 1er – 15 août 2024
+
+Stage réalisé dans le cadre du programme national Motatawi3, deuxième édition, organisé par le ministère chargé de la Jeunesse.
+
+- Participation aux opérations de guichet.
+- Initiation aux opérations de dépôts et de retraits.
+- Traitement des opérations liées aux services Amana.
+- Participation aux activités de réception et de gestion du courrier.
+
+### Agence Nationale de la Sécurité Routière – NARSA
+**Service des affaires financières et comptables** · Septembre – Octobre 2024
+
+- Participation aux travaux comptables et fiscaux.
+- Initiation au traitement de la TVA et de l'IS.
+- Classement et archivage des documents comptables.
+- Saisie et organisation des données financières.
+
+### Office National des Chemins de Fer – ONCF
+**Gare de Skhirat – Agent commercial** · Juin – Juillet 2025
+
+- Accueil et orientation des voyageurs.
+- Organisation des flux de voyageurs en gare.
+- Contrôle des titres de transport.
+- Assistance et accompagnement des usagers.
 
 ---
 
-## 04 — COMPÉTENCES TECHNIQUES
+## 06. COMPÉTENCES TECHNIQUES
 
-### Mes outils de travail
+### Outils informatiques
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=excel,python,mysql&theme=light" alt="Outils et programmation"/>
-
-</div>
-
-| Domaine | Compétences | Niveau actuel |
-|---|---|---|
-| Excel | Formules, tableaux et analyse de données | Intermédiaire |
-| PowerPoint | Présentations et supports d'analyse | Intermédiaire |
-| Word | Rédaction et mise en forme | Intermédiaire |
-| Power BI | Premières notions de visualisation | Débutant |
-| Python | Premières notions de programmation | Notions |
+| Outil | Niveau |
+|:---|:---|
+| Microsoft Excel | Intermédiaire |
+| Microsoft Word | Intermédiaire |
+| Microsoft PowerPoint | Intermédiaire |
+| Power BI | Débutant |
+| Python | Notions |
 
 ### Compétences financières
 
-- Analyse financière et interprétation des ratios.
-- Lecture des états financiers.
+- Analyse financière et interprétation des états financiers.
 - Consolidation des comptes et normes IFRS.
 - Fondamentaux des marchés financiers.
 - Gestion de portefeuille et diversification.
+- Évaluation d'entreprise.
 - Fiscalité : TVA et IS.
 - Gestion des risques et contrôle interne.
+- Contrôle de gestion et pilotage de la performance.
 
 ---
 
-## 05 — LANGUES
-
-*Mes compétences linguistiques et mon évolution.*
+## 07. LANGUES
 
 | Langue | Niveau |
-|---|---|
+|:---|:---|
 | 🇲🇦 Arabe | Langue maternelle |
 | 🇫🇷 Français | B1 – Intermédiaire |
 | 🇬🇧 Anglais | B1 – Intermédiaire |
 | 🇪🇸 Espagnol | A1 – Débutant |
 
-### Mes objectifs linguistiques
-
-- Français : progresser vers le niveau C1.
-- Anglais : progresser vers le niveau C1 et préparer l'IELTS.
-- Espagnol : consolider les bases.
-
----
-
-## 06 — EXPÉRIENCES PROFESSIONNELLES
-
-**NARSA – Affaires financières et comptables**
-
-Comptabilité, fiscalité, TVA, IS et travaux administratifs financiers.
-
-**Trésorerie Générale du Royaume – TGR**
-
-Participation aux activités de recouvrement et de gestion des créances.
-
-**Cypher Conseil et Gestion**
-
-Travaux comptables, opérations bancaires, suivi des achats et ventes, paie et déclarations CNSS.
-
-**ONCF – Activités commerciales**
-
-Accueil, accompagnement des voyageurs et opérations commerciales en gare.
+**Objectifs linguistiques :**
+- Anglais : progression vers C1 et préparation de l'IELTS.
+- Français : progression vers C1.
+- Espagnol : consolidation des bases.
 
 ---
 
-## 07 — FORMATION
+## 08. LICENCES ET CERTIFICATIONS
 
-🎓 **Master Finance de Marché et d'Entreprise**  
-FSJES Souissi – Université Mohammed V de Rabat  
-2025–2027
+### English Lower Intermediate B1.1
+**Università di Napoli Federico II – Coursera** · Novembre 2026
 
-🎓 **Licence fondamentale en gestion**  
-FSJES Souissi – Université Mohammed V de Rabat  
-2022–2025
+Identifiant : `AQC13OXDUXC4`
+
+[Consulter et vérifier le certificat](https://www.coursera.org/account/accomplishments/verify/AQC13OXDUXC4)
+
+### Conférence scientifique « Thèse de doctorat et science utile »
+**KEWI-AI Research Team** · Juin 2026
+
+Participation à une conférence scientifique portant sur la méthodologie de recherche, la préparation d'une thèse et la production d'une recherche utile et à impact.
+
+[Consulter le certificat sur LinkedIn](https://www.linkedin.com/in/manal-belkhdim-2676352b5/details/certifications/)
+
+### Programme TAAHOL
+**Association Nationale du Développement Digital – ANDD**
+
+[Consulter l'attestation sur LinkedIn](https://www.linkedin.com/in/manal-belkhdim-2676352b5/details/certifications/)
+
+### Programme Motatawi3 2024
+**Ministère de la Promotion de la Jeunesse, de l'Insertion Professionnelle et du Service Civique**
+
+[Consulter le certificat sur LinkedIn](https://www.linkedin.com/in/manal-belkhdim-2676352b5/details/certifications/)
+
+### Français B1
+**Centre Privilège Rabat**
+
+[Consulter le certificat sur LinkedIn](https://www.linkedin.com/in/manal-belkhdim-2676352b5/details/certifications/)
 
 ---
 
-## 08 — EN COURS D'APPRENTISSAGE
-
-Je considère le développement des compétences comme un processus continu.
-
-| Domaine | Objectif |
-|---|---|
-| Excel | Approfondir l'analyse financière |
-| Finance de marché | Approfondir les mécanismes boursiers |
-| Gestion de portefeuille | Développer mes connaissances en investissement |
-| Python | Découvrir l'analyse financière assistée par programmation |
-| Power BI | Développer mes compétences en visualisation |
-| Anglais | Renforcer la communication professionnelle |
-
----
-
-## 09 — CONTACT
+## 09. CONTACT
 
 ### Construisons des opportunités ensemble !
 
 Je suis ouverte aux échanges professionnels, aux collaborations académiques et aux opportunités dans le secteur financier.
 
-**Je recherche particulièrement un stage PFE à partir de janvier 2027.**
+**Stage de fin d'études recherché à partir de janvier 2027.**
+
+📧 **E-mail :** [manal.belkhdim@um5r.ac.ma](mailto:manal.belkhdim@um5r.ac.ma)
+
+💼 **LinkedIn :** [Échanger avec moi](https://www.linkedin.com/in/manal-belkhdim-2676352b5/)
+
+💻 **GitHub :** [Découvrir mes travaux](https://github.com/manal-belkhdim)
+
+📄 **[Télécharger mon CV](assets/CV-Manal-Belkhdim.pdf)**
+
+---
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/manal-belkhdim-2676352b5/">
-<img src="https://img.shields.io/badge/ME%20RETROUVER%20SUR-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-📍 Rabat, Maroc
-
 **« La finance ne consiste pas uniquement à lire des chiffres, mais à comprendre les histoires et les décisions qu'ils révèlent. »**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101D35,100:0D9488&height=100&section=footer" width="100%"/>
+*MANAL BELKHDIM · FINANCE & INVESTISSEMENT*
 
 </div>
+
