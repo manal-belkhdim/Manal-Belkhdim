@@ -1,309 +1,61 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfolio professionnel de Manal Belkhdim — finance de marché, analyse financière, investissement et gestion des risques.">
-<title>Manal Belkhdim — Portfolio Finance</title>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Portfolio de Manal Belkhdim — finance de marché, analyse financière et investissement.">
+<title>Manal Belkhdim | Portfolio Finance</title>
 <style>
-:root{
-  --ink:#14243b;--muted:#65748a;--navy:#101e33;--blue:#315f91;
-  --teal:#168b83;--gold:#d4a84f;--paper:#f6f8fb;--line:#e5eaf0;
-  --white:#fff;--shadow:0 18px 50px rgba(18,39,65,.09);
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
-a{color:inherit;text-decoration:none}
-.container{width:min(1120px,calc(100% - 44px));margin:auto}
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font-weight:850;letter-spacing:.06em;color:var(--navy);font-size:15px}
-.brand span{color:var(--teal)}
-nav{display:flex;align-items:center;gap:27px;font-size:13px;color:#536176}
-nav a:hover{color:var(--teal)}
-.nav-cta{padding:10px 16px;border:1px solid #d7e2e8;border-radius:30px;color:var(--navy);font-weight:700}
-.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#101e33 0%,#173a5d 62%,#126c70 100%);color:white;padding:94px 0 78px}
-.hero:before{content:"";position:absolute;width:500px;height:500px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-130px;top:-240px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative}
-.eyebrow{font-size:11px;letter-spacing:.19em;text-transform:uppercase;color:#8ed3ca;font-weight:800}
-h1{font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-.055em;margin:19px 0 20px;font-weight:780}
-h1 em{font-style:normal;color:#8ed3ca}
-.hero p{max-width:610px;color:#d4deea;font-size:16px;margin:0 0 28px}
-.actions{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:30px;font-size:13px;font-weight:800;transition:.2s}
-.btn-primary{background:#fff;color:var(--navy)}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 25px #07182b55}
-.btn-outline{border:1px solid #ffffff55;color:#fff}
-.meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:34px;color:#c4d2df;font-size:12px}
-.meta span:before{content:"✳";color:var(--gold);margin-right:8px}
-.visual{min-height:310px;border:1px solid #ffffff25;border-radius:24px;background:linear-gradient(145deg,#ffffff12,#ffffff04);padding:25px;box-shadow:0 25px 70px #06182c44;position:relative}
-.visual-top{display:flex;justify-content:space-between;color:#dbe6ef;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
-.visual-number{font-size:35px;font-weight:800;letter-spacing:-.04em;margin-top:26px}
-.visual-caption{color:#b7c9d8;font-size:12px}
-.chart{height:115px;display:flex;align-items:end;gap:10px;margin-top:18px;border-bottom:1px solid #ffffff35;padding:0 5px}
-.bar{flex:1;border-radius:5px 5px 0 0;background:linear-gradient(180deg,#8ed3ca,#278d91);opacity:.9}
-.bar:nth-child(1){height:32%}.bar:nth-child(2){height:48%}.bar:nth-child(3){height:42%}.bar:nth-child(4){height:66%}.bar:nth-child(5){height:57%}.bar:nth-child(6){height:82%}.bar:nth-child(7){height:100%}
-.visual-foot{display:flex;justify-content:space-between;color:#b7c9d8;font-size:11px;margin-top:12px}
-section{padding:82px 0}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}
-.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);font-weight:850}
-h2{font-size:clamp(29px,4vw,43px);line-height:1.12;letter-spacing:-.04em;margin:10px 0 0;color:var(--navy)}
-.section-intro{max-width:440px;color:var(--muted);font-size:14px;margin:0}
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
-.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:27px;box-shadow:0 8px 28px rgba(18,39,65,.035)}
-.panel p{margin:0;color:#526176;font-size:14px}
-.focus-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
-.focus{padding:14px;border-radius:12px;background:#f4f7fa;font-size:13px;font-weight:750;color:var(--navy)}
-.focus small{display:block;color:var(--muted);font-weight:500;margin-top:3px}
-.objective{background:var(--navy);color:#fff;border-radius:18px;padding:27px;position:relative;overflow:hidden}
-.objective:after{content:"01";position:absolute;right:12px;bottom:-42px;font-size:150px;font-weight:900;color:#ffffff08}
-.objective .kicker{color:#8ed3ca}
-.objective h3{font-size:22px;line-height:1.25;margin:14px 0}
-.objective p{color:#c3d0dc;font-size:13px;max-width:390px}
-.pill{display:inline-block;border:1px solid #ffffff38;border-radius:30px;padding:7px 11px;font-size:11px;color:#e6eef5;margin:4px 4px 0 0}
-.projects{background:#fff}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:23px}
-.filter{border:1px solid var(--line);background:white;padding:8px 13px;border-radius:30px;color:#536176;font-size:12px;cursor:pointer}
-.filter.active,.filter:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
-.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.project{border:1px solid var(--line);border-radius:17px;padding:24px;background:#fff;transition:.22s;display:flex;flex-direction:column;min-height:300px}
-.project:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cbd9e3}
-.project-top{display:flex;justify-content:space-between;align-items:center}
-.project-no{font-size:11px;letter-spacing:.13em;color:#8794a5;font-weight:800}
-.project-icon{width:42px;height:42px;display:grid;place-items:center;background:#eef6f5;color:var(--teal);border-radius:13px;font-size:20px}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin:17px 0 10px}
-.tag{font-size:10px;color:#39736f;background:#edf7f5;border-radius:20px;padding:5px 9px;font-weight:750}
-.project h3{font-size:20px;line-height:1.25;margin:2px 0 9px;color:var(--navy)}
-.project p{font-size:13px;color:var(--muted);margin:0 0 15px}
-.project ul{padding-left:17px;margin:0 0 20px;color:#536176;font-size:12px}
-.project li{margin:4px 0}
-.project-link{margin-top:auto;color:var(--teal);font-size:12px;font-weight:850}
-.project-link span{font-size:17px;margin-left:4px}
-.note{margin-top:20px;color:#7a8798;font-size:11px}
-.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.skill-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:21px}
-.skill-card .symbol{font-size:22px}
-.skill-card h3{font-size:15px;margin:10px 0 5px;color:var(--navy)}
-.skill-card p{font-size:12px;color:var(--muted);margin:0}
-.level{display:inline-block;margin-top:13px;font-size:10px;font-weight:800;color:#32766f;background:#edf7f5;padding:5px 9px;border-radius:20px}
-.path{background:#fff}
-.timeline{border-left:2px solid #dce8e8;margin:28px 0 0 8px;padding-left:27px;display:grid;gap:25px}
-.step{position:relative}
-.step:before{content:"";position:absolute;left:-35px;top:6px;width:13px;height:13px;background:var(--teal);border:3px solid #e7f4f2;border-radius:50%}
-.step small{color:var(--teal);font-weight:850;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
-.step h3{font-size:17px;margin:4px 0;color:var(--navy)}
-.step p{font-size:13px;color:var(--muted);margin:0}
-.language-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.language{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px}
-.language strong{display:block;font-size:14px}
-.language span{font-size:11px;color:var(--muted)}
-.dots{display:flex;gap:5px;margin-top:12px}
-.dots i{width:17px;height:5px;border-radius:5px;background:#e5ebef}
-.dots i.on{background:var(--teal)}
-.contact{background:linear-gradient(120deg,#101e33,#174b61);color:white;text-align:center;padding:75px 0}
-.contact h2{color:#fff}
-.contact p{color:#c7d6e2;max-width:570px;margin:15px auto 25px;font-size:14px}
-footer{padding:22px 0;text-align:center;color:#7a8798;font-size:11px}
-@media(max-width:800px){
- nav{gap:13px}nav a:not(.nav-cta){display:none}
- .hero-grid,.about-grid{grid-template-columns:1fr}
- .visual{max-width:520px}
- .skills-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:560px){
- .container{width:min(100% - 30px,1120px)}
- .hero{padding:68px 0 55px}
- section{padding:60px 0}
- .section-head{display:block}.section-intro{margin-top:15px}
- .project-grid,.skills-grid{grid-template-columns:1fr}
- .language-grid{grid-template-columns:repeat(2,1fr)}
- .focus-list{grid-template-columns:1fr}
- .visual{min-height:280px}
-}
-</style>
-</head>
-<body>
-<header>
-  <div class="container nav">
-    <a class="brand" href="#accueil">MB<span>.</span></a>
-    <nav aria-label="Navigation principale">
-      <a href="#projets">Projets</a>
-      <a href="#expertise">Expertise</a>
-      <a href="#parcours">Parcours</a>
-      <a href="#langues">Langues</a>
-      <a class="nav-cta" href="#contact">Me contacter ↗</a>
-    </nav>
-  </div>
-</header>
-
+:root{--n:#101e33;--b:#214b70;--t:#168b83;--m:#8ed3ca;--g:#d4a84f;--p:#f5f7fa;--i:#172940;--s:#68778b;--l:#e4eaf0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--p);color:var(--i);font:15px/1.65 Inter,system-ui,sans-serif}a{color:inherit;text-decoration:none}.c{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;background:#ffffffef;backdrop-filter:blur(12px);border-bottom:1px solid var(--l);z-index:5}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:.08em;color:var(--n)}.brand span{color:var(--t)}nav{display:flex;gap:22px;font-size:13px;color:#526176}nav a:hover{color:var(--t)}
+.hero{background:linear-gradient(120deg,#101e33,#173a5d 62%,#126c70);color:white;padding:75px 0;overflow:hidden}.hg{display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}.ey,.k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--m);font-weight:850}h1{font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-.05em;margin:18px 0}h1 em{font-style:normal;color:var(--m)}.hero p{max-width:600px;color:#d5e0e9}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}.btn{display:inline-block;padding:11px 17px;border-radius:30px;font-size:13px;font-weight:800}.white{background:white;color:var(--n)}.border{border:1px solid #ffffff66;color:white}.meta{font-size:12px;color:#c7d5e1;margin-top:24px}.photo{width:min(100%,320px);height:390px;object-fit:cover;object-position:center 27%;border:9px solid #ffffff20;border-radius:180px 180px 24px 24px;box-shadow:0 25px 60px #07182b66;display:block;margin:auto}
+section{padding:72px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}.k{color:var(--t)}h2{font-size:clamp(29px,4vw,42px);line-height:1.12;color:var(--n);letter-spacing:-.04em;margin:8px 0}.intro{max-width:440px;color:var(--s);font-size:14px}.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.panel,.card,.skill,.lang{background:white;border:1px solid var(--l);border-radius:17px;padding:23px}.panel p,.card p,.skill p{color:var(--s);font-size:13px}.focus{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}.focus div{background:#f1f6f7;border-radius:10px;padding:12px;font-size:12px;font-weight:800}.focus small{display:block;color:var(--s);font-weight:500}.objective{background:var(--n);color:white;border-radius:17px;padding:24px}.objective .k{color:var(--m)}.objective p{color:#c5d3df;font-size:13px}.pill,.tag{display:inline-block;border-radius:30px;padding:5px 9px;font-size:10px;font-weight:800;margin:4px 3px 0 0}.pill{border:1px solid #ffffff55}.projects{background:white}.cards{display:grid;grid-template-columns:1fr 1fr;gap:15px}.card{display:flex;flex-direction:column;min-height:245px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 15px 35px #14243b12}.tag{background:#edf7f5;color:#39736f}.card h3{color:var(--n);font-size:18px;line-height:1.25;margin:12px 0 5px}.card ul{font-size:12px;color:var(--s);padding-left:17px}.card .foot{margin-top:auto;color:var(--t);font-size:12px;font-weight:800}.doclinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.doclinks a{display:inline-block;background:#edf7f5;color:#246b66;border:1px solid #d5ebe7;border-radius:22px;padding:8px 12px;font-size:11px;font-weight:850}.doclinks a:hover{background:#dff1ed}.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cert{background:white;border:1px solid var(--l);border-radius:16px;padding:20px;display:flex;flex-direction:column;min-height:190px}.cert h3{font-size:15px;line-height:1.35;color:var(--n);margin:10px 0 5px}.cert p{font-size:12px;color:var(--s);margin:0 0 14px}.cert a{margin-top:auto;color:var(--t);font-size:12px;font-weight:850}.cert .tag{align-self:flex-start}.timelinegrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.timeline{background:white;border:1px solid var(--l);border-radius:17px;padding:24px}.timeline h3{color:var(--n);margin-top:0}.line{border-left:2px solid #dce9e7;margin-left:7px;padding-left:20px;display:grid;gap:18px}.item{position:relative}.item:before{content:'';position:absolute;left:-27px;top:6px;width:10px;height:10px;background:var(--t);border:3px solid #e7f4f2;border-radius:50%}.item small{color:var(--t);font-size:10px;font-weight:850;text-transform:uppercase;letter-spacing:.06em}.item b{display:block;color:var(--n);font-size:14px}.item p,.item li{font-size:11px;color:var(--s);margin:2px 0}.item ul{padding-left:16px;margin:4px 0}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.skill b{display:block;color:var(--n);margin:7px 0}.skill p{margin:0}.level{display:inline-block;margin-top:10px;background:#edf7f5;color:#39736f;border-radius:20px;padding:4px 8px;font-size:10px;font-weight:800}.langs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.lang b{display:block}.lang small{color:var(--s)}.dots{display:flex;gap:4px;margin-top:10px}.dots i{height:5px;width:17px;border-radius:5px;background:#e4eaee}.dots i.on{background:var(--t)}.contact{background:linear-gradient(120deg,#101e33,#174b61);color:white;text-align:center}.contact h2{color:white}.contact p{color:#c9d7e2}.contact a{display:inline-block;margin:7px;padding:10px 15px;border:1px solid #ffffff66;border-radius:30px;font-size:13px}.contact a.main{background:white;color:var(--n)}footer{text-align:center;padding:20px;color:#7b8796;font-size:11px}
+@media(max-width:760px){.hg,.grid2,.timelinegrid{grid-template-columns:1fr}.certs{grid-template-columns:1fr 1fr}.photo{width:250px;height:310px}.head{display:block}.intro{margin-top:10px}nav{gap:12px}nav a:not(:last-child){display:none}.skills{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.cards,.skills,.certs{grid-template-columns:1fr}.langs{grid-template-columns:1fr 1fr}.focus{grid-template-columns:1fr}.hero{padding:55px 0}section{padding:55px 0}}
+</style></head><body>
+<header><div class="c nav"><a class="brand" href="#top">MB<span>.</span></a><nav><a href="#profil">Profil</a><a href="#projets">Projets</a><a href="#formation">Formation</a><a href="#experiences">Expériences</a><a href="#competences">Compétences</a><a href="#certifications">Certifications</a><a href="#contact">Contact ↗</a></nav></div></header>
 <main>
-<section class="hero" id="accueil">
-  <div class="container hero-grid">
-    <div>
-      <div class="eyebrow">Portfolio · Finance & analyse</div>
-      <h1>Les chiffres<br>racontent une <em>histoire.</em><br>Je l'analyse.</h1>
-      <p>Je suis Manal Belkhdim, étudiante en Master Finance de Marché et d'Entreprise à l'Université Mohammed V de Rabat. Je m'intéresse aux marchés financiers, à l'investissement et à l'analyse de la performance.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#projets">Explorer mes projets ↗</a>
-        <a class="btn btn-outline" href="https://www.linkedin.com/in/manal-belkhdim-2676352b5/" target="_blank" rel="noopener">Voir mon LinkedIn ↗</a>
-      </div>
-      <div class="meta"><span>Recherche de stage PFE · Janvier 2027</span><span>Rabat, Maroc</span></div>
-    </div>
-    <div class="visual" aria-label="Illustration décorative de données financières">
-      <div class="visual-top"><span>Finance × Analyse</span><span>01 / Portfolio</span></div>
-      <div class="visual-number">Analyse <span style="color:#8ed3ca">→</span> Décision</div>
-      <div class="visual-caption">Comprendre les indicateurs pour éclairer les choix financiers.</div>
-      <div class="chart"><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i></div>
-      <div class="visual-foot"><span>DONNÉES</span><span>PERFORMANCE</span><span>STRATÉGIE</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="profil">
-  <div class="container">
-    <div class="section-head">
-      <div><div class="kicker">01 / Profil</div><h2>Une curiosité tournée<br>vers la finance.</h2></div>
-      <p class="section-intro">Un parcours construit autour de l'analyse, de la compréhension des marchés et de la maîtrise des risques.</p>
-    </div>
-    <div class="about-grid">
-      <div class="panel">
-        <p>Actuellement en deuxième année du Master Finance de Marché et d'Entreprise à la FSJES Souissi, je développe des compétences en analyse financière, marchés de capitaux, consolidation IFRS et contrôle de gestion. Mes projets universitaires me permettent de relier les concepts financiers à des problématiques concrètes.</p>
-        <div class="focus-list">
-          <div class="focus">📈 Marchés financiers<small>IPO · Investissement · Portefeuille</small></div>
-          <div class="focus">📊 Analyse financière<small>États financiers · Ratios · IFRS</small></div>
-          <div class="focus">🛡️ Gestion des risques<small>COSO · Contrôle interne</small></div>
-          <div class="focus">⚙️ Pilotage<small>ABC · BSC · OVAR</small></div>
-        </div>
-      </div>
-      <aside class="objective">
-        <div class="kicker">Objectif professionnel</div>
-        <h3>Mettre mes connaissances au service de missions financières concrètes.</h3>
-        <p>Je recherche un stage de fin d'études de quatre mois à partir de janvier 2027, dans un environnement lié à la finance de marché, l'investissement, la gestion de portefeuille ou l'analyse financière.</p>
-        <span class="pill">Stage PFE · 4 mois</span><span class="pill">À partir de janvier 2027</span>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<section class="projects" id="projets">
-  <div class="container">
-    <div class="section-head">
-      <div><div class="kicker">02 / Portfolio analytique</div><h2>Des projets qui donnent<br>du sens aux chiffres.</h2></div>
-      <p class="section-intro">Une sélection de travaux universitaires et d'expériences d'apprentissage autour de la finance, des marchés et du pilotage.</p>
-    </div>
-    <div class="project-grid">
-      <article class="project">
-        <div class="project-top"><span class="project-no">ÉTUDE 01 / MARCHÉ FINANCIER</span><span class="project-icon">↗</span></div>
-        <div class="tags"><span class="tag">IPO</span><span class="tag">Bourse de Casablanca</span><span class="tag">Recherche</span></div>
-        <h3>Les introductions en bourse au Maroc (2015–2024)</h3>
-        <p>Étude de la dynamique des IPO, des caractéristiques des entreprises introduites et de la répartition sectorielle à la Bourse de Casablanca.</p>
-        <ul><li>Revue de littérature et cadre conceptuel.</li><li>Analyse empirique des introductions.</li><li>Étude de la structure et de la dynamique du marché.</li></ul>
-        <a class="project-link" href="https://github.com/YOUR-USERNAME/ipo-casablanca-2015-2024">Découvrir l'étude <span>→</span></a>
-      </article>
-      <article class="project">
-        <div class="project-top"><span class="project-no">ÉTUDE 02 / ANALYSE FINANCIÈRE</span><span class="project-icon">▥</span></div>
-        <div class="tags"><span class="tag">IFRS</span><span class="tag">Consolidation</span><span class="tag">Rentabilité</span></div>
-        <h3>Analyse financière du Groupe Maroc Telecom (2023–2025)</h3>
-        <p>Analyse des états financiers consolidés, de la qualité des actifs et de la performance financière du Groupe sur trois exercices.</p>
-        <ul><li>Analyse du bilan consolidé et des ajustements.</li><li>Goodwill, dépréciation et sensibilité par UGT.</li><li>Free Cash Flow, endettement, ROE et ROA.</li></ul>
-        <a class="project-link" href="https://www.linkedin.com/in/manal-belkhdim-2676352b5/overlay/Project/676274117/treasury/?profileId=ACoAAEu77i8BgNJllhjUORMV7OYBClRnm7uFMqQ" target="_blank" rel="noopener">Voir le projet sur LinkedIn <span>→</span></a>
-      </article>
-      <article class="project">
-        <div class="project-top"><span class="project-no">ÉTUDE 03 / RISQUES</span><span class="project-icon">⬡</span></div>
-        <div class="tags"><span class="tag">COSO</span><span class="tag">ISO 31000</span><span class="tag">Contrôle interne</span></div>
-        <h3>Contrôle interne des salles des marchés</h3>
-        <p>Étude des dispositifs de contrôle et des référentiels mobilisés pour maîtriser les risques dans les environnements de marché.</p>
-        <ul><li>COSO, COCO et ISO 31000.</li><li>Modèle des trois lignes de l'IIA.</li><li>Cadres de Bâle, MiFID II et SOX.</li></ul>
-        <a class="project-link" href="https://github.com/YOUR-USERNAME/internal-control-trading-rooms">Découvrir l'étude <span>→</span></a>
-      </article>
-      <article class="project">
-        <div class="project-top"><span class="project-no">ÉTUDE 04 / PILOTAGE</span><span class="project-icon">◎</span></div>
-        <div class="tags"><span class="tag">ABC</span><span class="tag">TDABC</span><span class="tag">Performance</span></div>
-        <h3>Méthode ABC et pilotage de la performance</h3>
-        <p>Analyse de la méthode ABC pour améliorer l'affectation des charges indirectes et affiner l'analyse de rentabilité.</p>
-        <ul><li>Activités et inducteurs de coûts.</li><li>Rentabilité des produits et clients.</li><li>Liens avec BSC et OVAR.</li></ul>
-        <a class="project-link" href="https://github.com/YOUR-USERNAME/activity-based-costing">Découvrir l'étude <span>→</span></a>
-      </article>
-      <article class="project">
-        <div class="project-top"><span class="project-no">ÉTUDE 05 / INVESTISSEMENT</span><span class="project-icon">⌁</span></div>
-        <div class="tags"><span class="tag">Simulation</span><span class="tag">Portefeuille</span><span class="tag">Marché marocain</span></div>
-        <h3>Championnat de l'École de la Bourse de Casablanca – 2026</h3>
-        <p>Participation à une simulation boursière avec un capital virtuel initial de 1 000 000 MAD.</p>
-        <ul><li>Suivi des sociétés cotées.</li><li>Observation des cours et mouvements de marché.</li><li>Décisions d'investissement et réflexion sur la diversification.</li></ul>
-        <a class="project-link" href="https://github.com/YOUR-USERNAME/casablanca-stock-market">Découvrir le projet <span>→</span></a>
-      </article>
-      <article class="project">
-        <div class="project-top"><span class="project-no">ÉTUDE 06 / FINANCES PUBLIQUES</span><span class="project-icon">▤</span></div>
-        <div class="tags"><span class="tag">Budget</span><span class="tag">Dette publique</span><span class="tag">Maroc</span></div>
-        <h3>Analyse du budget de l'État marocain</h3>
-        <p>Étude des équilibres budgétaires, de l'endettement et des priorités de dépenses à travers la LF 2025 et le PLF 2026.</p>
-        <ul><li>Recettes et dépenses publiques.</li><li>Déficit budgétaire et dette.</li><li>Investissement, santé et éducation.</li></ul>
-        <a class="project-link" href="https://github.com/YOUR-USERNAME/morocco-public-finance">Découvrir l'étude <span>→</span></a>
-      </article>
-    </div>
-    <p class="note">Les liens GitHub des projets sont des emplacements à remplacer après création des dépôts. Les travaux académiques sont présentés comme tels ; les simulations ne constituent pas des performances d'investissement réelles.</p>
-  </div>
-</section>
-
-<section id="expertise">
-  <div class="container">
-    <div class="section-head">
-      <div><div class="kicker">03 / Expertise</div><h2>Des bases financières,<br>des outils en progression.</h2></div>
-      <p class="section-intro">Des compétences développées dans le cadre de ma formation, de mes projets et de mes expériences.</p>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card"><div class="symbol">📈</div><h3>Finance de marché</h3><p>Marchés financiers, IPO, instruments financiers et fondamentaux de la gestion de portefeuille.</p><span class="level">Connaissances académiques</span></div>
-      <div class="skill-card"><div class="symbol">📊</div><h3>Analyse financière</h3><p>États financiers, ratios, rentabilité, diagnostic financier et analyse de la performance.</p><span class="level">Pratique académique</span></div>
-      <div class="skill-card"><div class="symbol">🧾</div><h3>IFRS & consolidation</h3><p>Comptes consolidés, analyse du goodwill et lecture des états financiers.</p><span class="level">Pratique académique</span></div>
-      <div class="skill-card"><div class="symbol">🛡️</div><h3>Risques & contrôle</h3><p>COSO, ISO 31000, contrôle interne et compréhension des risques financiers.</p><span class="level">Connaissances académiques</span></div>
-      <div class="skill-card"><div class="symbol">⚙️</div><h3>Contrôle de gestion</h3><p>Méthode ABC, inducteurs de coûts, BSC et OVAR.</p><span class="level">Pratique académique</span></div>
-      <div class="skill-card"><div class="symbol">💻</div><h3>Outils numériques</h3><p>Excel, Word, PowerPoint, notions de Python et premières notions de Power BI.</p><span class="level">En développement</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="path" id="parcours">
-  <div class="container">
-    <div class="section-head">
-      <div><div class="kicker">04 / Parcours</div><h2>Un parcours entre<br>finance et terrain.</h2></div>
-      <p class="section-intro">Une formation en gestion et finance enrichie par des expériences dans les environnements public, comptable et commercial.</p>
-    </div>
-    <div class="timeline">
-      <div class="step"><small>2025 – 2027 · En cours</small><h3>Master Finance de Marché et d'Entreprise</h3><p>FSJES Souissi – Université Mohammed V de Rabat.</p></div>
-      <div class="step"><small>2022 – 2025 · Diplôme obtenu</small><h3>Licence fondamentale en gestion</h3><p>FSJES Souissi – Université Mohammed V de Rabat.</p></div>
-      <div class="step"><small>Expérience professionnelle</small><h3>NARSA – Affaires financières et comptables</h3><p>Travaux comptables et fiscaux, TVA, IS et traitement de données.</p></div>
-      <div class="step"><small>Expérience professionnelle</small><h3>Trésorerie Générale du Royaume – TGR</h3><p>Participation aux activités de recouvrement et de gestion des créances.</p></div>
-      <div class="step"><small>Expérience professionnelle</small><h3>Cypher Conseil et Gestion</h3><p>Opérations comptables, suivi des achats et ventes, paie et déclarations CNSS.</p></div>
-      <div class="step"><small>Expérience professionnelle</small><h3>ONCF – Activités commerciales</h3><p>Accueil, accompagnement des voyageurs et opérations commerciales en gare.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="langues">
-  <div class="container">
-    <div class="section-head">
-      <div><div class="kicker">05 / Langues</div><h2>Communiquer et<br>continuer à progresser.</h2></div>
-      <p class="section-intro">Niveaux déclarés et objectifs de progression linguistique.</p>
-    </div>
-    <div class="language-grid">
-      <div class="language"><strong>🇲🇦 Arabe</strong><span>Langue maternelle</span><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
-      <div class="language"><strong>🇫🇷 Français</strong><span>B1 · Intermédiaire</span><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
-      <div class="language"><strong>🇬🇧 Anglais</strong><span>B1 · Intermédiaire</span><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
-      <div class="language"><strong>🇪🇸 Espagnol</strong><span>A1 · Débutant</span><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="container">
-    <div class="kicker">06 / Contact</div>
-    <h2>Et si nous transformions<br>les connaissances en projets ?</h2>
-    <p>Je suis ouverte aux échanges avec les professionnels de la finance, aux collaborations académiques et aux opportunités de stage PFE à partir de janvier 2027.</p>
-    <a class="btn btn-primary" href="https://www.linkedin.com/in/manal-belkhdim-2676352b5/" target="_blank" rel="noopener">Échanger sur LinkedIn ↗</a>
-  </div>
-</section>
-</main>
-<footer><div class="container">© 2026 Manal Belkhdim · Portfolio professionnel · Rabat, Maroc</div></footer>
-</body>
-</html>
+<section class="hero" id="top"><div class="c hg"><div><div class="ey">Portfolio professionnel · Finance & analyse</div><h1>Les chiffres racontent une <em>histoire.</em><br>Je l'analyse.</h1><p>Je suis Manal Belkhdim, étudiante en Master Finance de Marché et d'Entreprise à l'Université Mohammed V de Rabat. Je m'intéresse aux marchés financiers, à l'investissement et à l'analyse de la performance.</p><div class="actions"><a class="btn white" href="#projets">Découvrir mes projets ↗</a><a class="btn border" href="assets/CV-Manal-Belkhdim.pdf" download>Télécharger mon CV ↓</a></div><div class="meta">✳ Stage PFE · Janvier 2027 &nbsp;&nbsp; ✳ Rabat, Maroc</div></div><img class="photo" src="assets/photo-manal.jpg" alt="Portrait de Manal Belkhdim"></div></section>
+<section id="profil"><div class="c"><div class="head"><div><div class="k">01 / Profil</div><h2>Une curiosité tournée<br>vers la finance.</h2></div><p class="intro">Un parcours construit autour de l'analyse, de la compréhension des marchés et de la maîtrise des risques.</p></div><div class="grid2"><div class="panel"><p>Actuellement en deuxième année du Master Finance de Marché et d'Entreprise à la FSJES Souissi, je développe des compétences en analyse financière, marchés de capitaux, consolidation IFRS et contrôle de gestion. Mes projets universitaires et mes expériences m'ont permis de relier les connaissances théoriques à des problématiques concrètes.</p><div class="focus"><div>📈 Marchés financiers<small>IPO · Investissement · Portefeuille</small></div><div>📊 Analyse financière<small>États financiers · Ratios · IFRS</small></div><div>🛡️ Gestion des risques<small>COSO · Contrôle interne</small></div><div>⚙️ Pilotage<small>ABC · BSC · OVAR</small></div></div></div><aside class="objective"><div class="k">Objectif professionnel</div><h3>Mettre mes connaissances au service de missions financières concrètes.</h3><p>Je recherche un stage de fin d'études à partir de janvier 2027, dans un environnement lié à la finance de marché, l'investissement, la gestion de portefeuille ou l'analyse financière.</p><span class="pill">Stage PFE</span><span class="pill">À partir de janvier 2027</span></aside></div></div></section>
+<section class="projects" id="projets"><div class="c"><div class="head"><div><div class="k">02 / Projets</div><h2>Des recherches et des analyses<br>au service de la compréhension.</h2></div><p class="intro">Travaux universitaires, recherches collectives et projets d'application autour de la finance et de l'économie.</p></div><div class="cards">
+<article class="card"><div><span class="tag">PFE Licence</span><span class="tag">IPO</span><span class="tag">2015–2024</span></div><h3>Les introductions en bourse au Maroc : dynamiques de 2015 à 2024</h3><p>Étude théorique et empirique des sociétés introduites en bourse, avec collecte et analyse de données.</p><ul><li>Mécanismes et enjeux des IPO.</li><li>Analyse des sociétés introduites et de leurs secteurs.</li><li>Rédaction d'un rapport structuré.</li></ul><span class="foot">Projet de fin d'études de licence</span><div class="doclinks"><a href="assets/PFE-Licence-IPO-2015-2024.pdf" target="_blank" rel="noopener">Consulter l'étude PDF ↗</a><a href="assets/PFE-Licence-IPO-2015-2024.pdf" download>Télécharger ↧</a></div></article>
+<article class="card"><div><span class="tag">Économie du savoir</span><span class="tag">Innovation</span><span class="tag">Automobile</span></div><h3>Le rôle de l'université dans la dynamique de l'innovation du secteur automobile</h3><p>Article scientifique collectif, non publié, consacré aux partenariats entre universités allemandes et constructeurs automobiles sur la période 2000–2023.</p><ul><li>Universités : TUM, RWTH Aachen et KIT.</li><li>Constructeurs : BMW, Volkswagen et Mercedes-Benz.</li><li>Recherche documentaire, analyse critique et rédaction scientifique.</li></ul><span class="foot">Article académique · Non publié</span><div class="doclinks"><a href="assets/Article-innovation-universite-automobile.pdf" target="_blank" rel="noopener">Lire l'article PDF ↗</a><a href="assets/Article-innovation-universite-automobile.pdf" download>Télécharger ↧</a></div></article>
+<article class="card"><div><span class="tag">IFRS</span><span class="tag">Consolidation</span></div><h3>Analyse des comptes consolidés de Maroc Telecom</h3><p>Analyse universitaire des états financiers consolidés et de la performance du groupe.</p><ul><li>Lecture du bilan et des indicateurs financiers.</li><li>Analyse du goodwill et des dépréciations.</li><li>Free Cash Flow, endettement et ratios.</li></ul><span class="foot">Projet académique</span></article>
+<article class="card"><div><span class="tag">COSO</span><span class="tag">ISO 31000</span><span class="tag">Risques</span></div><h3>Contrôle interne des salles des marchés</h3><p>Étude des dispositifs de contrôle et des référentiels mobilisés pour maîtriser les risques dans les environnements de marché.</p><ul><li>COSO, COCO et ISO 31000.</li><li>Modèle des trois lignes de l'IIA.</li><li>Référentiels et réglementation financière.</li></ul><span class="foot">Recherche et présentation académique</span></article>
+<article class="card"><div><span class="tag">ABC</span><span class="tag">TDABC</span><span class="tag">Performance</span></div><h3>Méthode ABC et pilotage de la performance</h3><p>Étude de la méthode ABC et de sa contribution à une meilleure affectation des charges indirectes.</p><ul><li>Activités et inducteurs de coûts.</li><li>Rentabilité des produits et services.</li><li>Articulation avec BSC et OVAR.</li></ul><span class="foot">Travail académique</span></article>
+<article class="card"><div><span class="tag">Simulation</span><span class="tag">Portefeuille</span><span class="tag">Maroc</span></div><h3>Championnat de l'École de la Bourse de Casablanca – 2026</h3><p>Participation à une simulation boursière avec un capital virtuel initial de 1 000 000 MAD.</p><ul><li>Suivi des sociétés cotées et des cours.</li><li>Décisions d'investissement en environnement simulé.</li><li>Réflexion sur diversification et risque.</li></ul><span class="foot">Expérience de simulation</span></article>
+</div><p class="intro" style="font-size:11px;margin-top:16px">Les projets présentés sont des travaux académiques ou des activités de simulation. L'article scientifique est indiqué comme non publié.</p></div></section>
+<section id="formation"><div class="c"><div class="head"><div><div class="k">03 / Formation</div><h2>Parcours académique.</h2></div><p class="intro">Un parcours universitaire en gestion, puis une spécialisation en finance de marché et d'entreprise.</p></div><div class="timeline"><div class="line">
+<div class="item"><small>2021 – 2022</small><b>Baccalauréat en Économie et Gestion</b><p>Lycée Ibn Rochd · Témara</p></div>
+<div class="item"><small>2022 – 2025</small><b>Licence fondamentale en Gestion</b><p>FSJES · Université Mohammed V de Rabat</p></div>
+<div class="item"><small>Octobre 2025 – juillet 2027</small><b>Master Finance de Marché et d'Entreprise</b><p>FSJES Souissi · Université Mohammed V de Rabat</p></div>
+<div class="item"><small>Depuis octobre 2026</small><b>Formation en langue anglaise</b><p>American Institute · Témara</p></div>
+</div></div></div></section>
+<section id="experiences" style="background:#fff"><div class="c"><div class="head"><div><div class="k">04 / Expériences</div><h2>Expériences professionnelles.</h2></div><p class="intro">Cinq expériences dans les domaines de la perception publique, des services bancaires, de la comptabilité, de la fiscalité et de l'accueil des voyageurs.</p></div><div class="timeline"><div class="line">
+<div class="item"><small>Avril – mai 2024 · 2 mois</small><b>Stagiaire – Trésorerie Générale du Royaume (TGR), Perception Al Massira</b><p>Témara · Appui aux opérations de perception et au recouvrement des créances.</p></div>
+<div class="item"><small>1er – 15 août 2024 · 15 jours</small><b>Stagiaire caissière – Al Barid Bank</b><p>Skhirat · Programme Motatawi3 2024.</p><ul><li>Opérations de retraits et versements.</li><li>Gestion des dépôts et suivi des courriers recommandés.</li></ul></div>
+<div class="item"><small>Septembre – octobre 2024 · 2 mois</small><b>Stagiaire Comptabilité et Fiscalité – NARSA</b><p>Agence Nationale de la Sécurité Routière · Département des affaires financières et comptables.</p><ul><li>Déclarations de TVA et d'impôt sur les sociétés (IS).</li><li>Saisie des données comptables, préparation des attestations et organisation des archives.</li></ul></div>
+<div class="item"><small>Juin – juillet 2025</small><b>Agente commerciale – ONCF</b><p>Gare de Skhirat · Accueil et orientation des voyageurs, contrôle des titres de transport et organisation des flux de voyageurs.</p></div>
+<div class="item"><small>Novembre 2025</small><b>Stagiaire comptable – Cypher Conseil &amp; Gestion</b><p>Aïn Atiq · Cabinet de conseil et de gestion.</p><ul><li>Comptabilisation des achats, ventes, opérations de caisse et de banque.</li><li>Préparation et contrôle des journaux comptables et des pièces justificatives.</li><li>Préparation des déclarations fiscales et sociales (CNSS) et élaboration des bulletins de paie.</li></ul></div>
+</div></div></div></section>
+<section id="competences"><div class="c"><div class="head"><div><div class="k">05 / Compétences</div><h2>Des fondamentaux solides,<br>une progression continue.</h2></div><p class="intro">Compétences développées pendant la formation, les projets et les expériences professionnelles.</p></div><div class="skills">
+<div class="skill">📈<b>Finance & marchés</b><p>Marchés financiers, analyse financière, évaluation d'entreprise et fondamentaux de la gestion de portefeuille.</p><span class="level">Connaissances académiques</span></div>
+<div class="skill">🧾<b>Comptabilité & fiscalité</b><p>Comptabilisation des opérations, TVA, IS, paie et déclarations sociales.</p><span class="level">Expérience pratique</span></div>
+<div class="skill">🌐<b>Consolidation & IFRS</b><p>Lecture des états financiers consolidés et notions de normes IFRS.</p><span class="level">Pratique académique</span></div>
+<div class="skill">🛡️<b>Risques & contrôle</b><p>COSO, ISO 31000, contrôle interne et compréhension des risques financiers.</p><span class="level">Connaissances académiques</span></div>
+<div class="skill">⚙️<b>Outils & pilotage</b><p>Excel, Word, PowerPoint, Canva, notions de Python et Power BI.</p><span class="level">En développement</span></div>
+<div class="skill">🤝<b>Qualités professionnelles</b><p>Rigueur, esprit d'analyse, autonomie, sens des responsabilités et travail en équipe.</p><span class="level">Atouts professionnels</span></div>
+</div></div></section>
+<section style="background:white" id="langues"><div class="c"><div class="head"><div><div class="k">06 / Langues</div><h2>Communiquer et<br>continuer à progresser.</h2></div><p class="intro">Niveaux linguistiques indiqués dans mon CV.</p></div><div class="langs">
+<div class="lang"><b>🇲🇦 Arabe</b><small>Langue maternelle</small><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+<div class="lang"><b>🇫🇷 Français</b><small>B2 · Intermédiaire avancé</small><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+<div class="lang"><b>🇬🇧 Anglais</b><small>B2 · Intermédiaire avancé</small><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+<div class="lang"><b>🇪🇸 Espagnol</b><small>A1 · Débutant</small><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</div></div></section>
+<section id="certifications" style="background:#f5f7fa"><div class="c"><div class="head"><div><div class="k">07 / Certifications</div><h2>Certifications et attestations.</h2></div><p class="intro">Formations linguistiques, engagement associatif et participation à des événements scientifiques.</p></div><div class="certs">
+<article class="cert"><span class="tag">Langues</span><h3>English Lower Intermediate B1.1</h3><p>Università di Napoli Federico II · Coursera · Novembre 2026</p><div class="doclinks"><a href="assets/Certificat-Anglais-B1-1.pdf" target="_blank" rel="noopener">Consulter le PDF ↗</a><a href="https://www.coursera.org/account/accomplishments/verify/AQC13OXDUXC4" target="_blank" rel="noopener">Vérifier sur Coursera ↗</a></div></article>
+<article class="cert"><span class="tag">Recherche scientifique</span><h3>« Thèse de doctorat et science utile »</h3><p>KEWI-AI Research Team · Attestation de participation · Juin 2026</p><div class="doclinks"><a href="assets/Attestation-KEWI-AI.pdf" target="_blank" rel="noopener">Consulter le PDF ↗</a><a href="assets/Attestation-KEWI-AI.pdf" download>Télécharger ↧</a></div></article>
+<article class="cert"><span class="tag">Engagement</span><h3>Certificat de programme « Motatawi3 2024 »</h3><p>Ministère de la Promotion de la Jeunesse, de l'Insertion Professionnelle et du Service Civique</p><a href="https://www.linkedin.com/in/manal-belkhdim-2676352b5/details/certifications/" target="_blank" rel="noopener">Voir sur LinkedIn ↗</a></article>
+<article class="cert"><span class="tag">Formation</span><h3>Attestation obtenue · Programme TAAHOL</h3><p>Association Nationale du Développement Digital (ANDD)</p><a href="https://www.linkedin.com/in/manal-belkhdim-2676352b5/details/certifications/" target="_blank" rel="noopener">Voir sur LinkedIn ↗</a></article>
+<article class="cert"><span class="tag">Langues</span><h3>Certificat de niveau B1 en langue française</h3><p>Centre Privilège · Rabat</p><a href="https://www.linkedin.com/in/manal-belkhdim-2676352b5/details/certifications/" target="_blank" rel="noopener">Voir sur LinkedIn ↗</a></article>
+</div></div></section>
+<section class="contact" id="contact"><div class="c"><div class="k">08 / Contact</div><h2>Échangeons autour de la finance<br>et des opportunités.</h2><p>Ouverte aux échanges professionnels, aux collaborations académiques et aux opportunités de stage PFE à partir de janvier 2027.</p><a class="main" href="https://www.linkedin.com/in/manal-belkhdim-2676352b5/" target="_blank" rel="noopener">Échanger sur LinkedIn ↗</a><a href="mailto:manal.belkhdim@um5r.ac.ma">M'envoyer un e-mail ↗</a><a href="assets/CV-Manal-Belkhdim.pdf" download>Télécharger mon CV ↓</a><p style="font-size:12px">manal.belkhdim@um5r.ac.ma</p></div></section>
+</main><footer>© 2026 Manal Belkhdim · Portfolio professionnel · Rabat, Maroc</footer></body></html>
